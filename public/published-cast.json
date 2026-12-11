@@ -1,0 +1,54 @@
+{
+  "groupPhoto": {
+    "imageDataUrl": "/assets/aistudio/Messenger_creation_E6F8ADE4-6147-4DF2-9E7D-524E51E4448E_773652bf.png",
+    "fileName": "the-great-gatsby-group-photo.jpg",
+    "caption": "Nine-Member Ensemble · The Great Gatsby Cast"
+  },
+  "overrides": {
+    "tom-buchanan": {
+      "memberName": "Jestoni",
+      "portraitDataUrl": "/assets/aistudio/Messenger_creation_911E6BA0-4DA1-4E9A-ADE4-DA44A68D9B8B_2ff54b94.jpeg",
+      "portraitFileName": "tom-buchanan-jestoni.jpg"
+    },
+    "jordan-baker": {
+      "memberName": "Ariel",
+      "portraitDataUrl": "/assets/aistudio/Messenger_creation_74D24D2F-8FD5-4C20-8702-C566E41D6196_083ca6a0.jpeg",
+      "portraitFileName": "jordan-baker-ariel.jpg"
+    },
+    "myrtle-wilson": {
+      "memberName": "Charlene",
+      "portraitDataUrl": "/assets/aistudio/Messenger_creation_FC53E97E-DC4E-4ACC-A949-56E43A513A1B_895bf877.jpeg",
+      "portraitFileName": "myrtle-wilson-charlene.jpg"
+    },
+    "george-wilson": {
+      "memberName": "Mark Jover",
+      "portraitDataUrl": "/assets/aistudio/Messenger_creation_432E85D3-B863-41CD-A437-A73309AA78CA_b54750c5.jpeg",
+      "portraitFileName": "george-wilson-mark-jover.jpg"
+    },
+    "meyer-wolfsheim": {
+      "memberName": "Cristalyn",
+      "portraitDataUrl": "/assets/aistudio/Messenger_creation_9EEFC6FE-A7E9-4572-82A9-5B4564CC9D5D_d1de11d3.jpeg",
+      "portraitFileName": "meyer-wolfsheim-cristalyn.jpg"
+    },
+    "dan-cody": {
+      "memberName": "Justine",
+      "portraitDataUrl": "/assets/aistudio/Messenger_creation_2E02767F-2CE7-461E-8F5D-4000F9123B5E_42a7d4ed.jpeg",
+      "portraitFileName": "dan-cody-justine.jpg"
+    },
+    "jay-gatsby": {
+      "memberName": "Marc",
+      "portraitDataUrl": "/assets/aistudio/Messenger_creation_8FE158DA-8C45-41B8-BCFB-F3834A119766_cd1830f6.jpeg",
+      "portraitFileName": "jay-gatsby-marc.jpg"
+    },
+    "daisy-buchanan": {
+      "memberName": "Jhastina",
+      "portraitDataUrl": "/assets/aistudio/Messenger_creation_E3A3790A-3F89-4142-9292-DE42FE211439_90734fe5.jpeg",
+      "portraitFileName": "daisy-buchanan-jhastina.jpg"
+    },
+    "nick-carraway": {
+      "memberName": "Kate",
+      "portraitDataUrl": "/assets/aistudio/Messenger_creation_6292CE1F-F2E1-4671-AFBD-421656C6FCE2_cd1b4a05.jpeg",
+      "portraitFileName": "nick-carraway-kate.jpg"
+    }
+  }
+}
